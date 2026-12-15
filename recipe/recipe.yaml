@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0.4"
+  version: "6.0.5"
 
 package:
   name: pyyaml
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/P/PyYAML/pyyaml-${{ version }}.tar.gz
-  sha256: e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a
+  sha256: 0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4
   patches:
     - 0001-Ensure-we-do-not-end-up-wih-CRLF-line-endings-on-tes.patch
 
